@@ -1,4 +1,8 @@
 #include "argparser.h"
+#include <cstring>
+#include <cctype>
+#include <cstdlib>
+#include <iostream>
 
 int IntMax(int a, int b) {
     return a > b ? a : b;
@@ -851,4 +855,4 @@ namespace nargparse {
         }
         return FinalCheck(parser);
     }
-}
+} // namespace nargparse

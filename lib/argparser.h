@@ -75,7 +75,7 @@ namespace nargparse {
         bool* bound_flag, 
         const char* name, 
         bool default_value = false);
-        
+
     void AddArgument(ArgumentParser& parser, 
         int* dest,
         const char* name, 
@@ -151,4 +151,4 @@ namespace nargparse {
     void FreeParser(nargparse::ArgumentParser& parser);
 
     bool Parse(ArgumentParser& parser, int argc, const char* const* argv);
-}
+} // namespace nargparse

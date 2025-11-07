@@ -542,23 +542,38 @@ namespace nargparse {
             }
         }
     }
+    const char* ReturnFromInlineValue(const char* inline_value, int& cli_arg_index, 
+        int argc, const char* const* argv) {
+
+        if (inline_value) {
+            return inline_value;
+        }
+        if (cli_arg_index + 1 >= argc) {
+            return nullptr;
+        }
+        return argv[++cli_arg_index];
+    }
+
+    void SetInlineValue(const char* token, const char*& eq, 
+        const char*& end, size_t& name_len) {
+        eq = std::strchr(token, '=');
+        end = eq ? eq : (token + std::strlen(token));
+        name_len = static_cast<size_t>(end - token);
+    }
     bool MatchLong(const ArgumentParser& parser, const char* token, 
         int& long_arg_index, const char*& inline_value) {
         
         if (!token || std::strncmp(token, "--", 2) != 0) {
             return false;
         }
-        const char* eq = std::strchr(token, '=');
-        const char* end = eq ? eq : (token + std::strlen(token));
-        const size_t name_len = static_cast<size_t>(end - token);
+        const char* eq = nullptr;
+        const char* end = nullptr;
+        size_t name_len = -1;
+        SetInlineValue(token, eq, end, name_len);
 
         for (int arg_index = 0; arg_index < parser.arguments_size; ++arg_index) {
             const Argument& arg = parser.arguments[arg_index];
             if (arg.type == ArgumentDataType::kFlag || !arg.long_flag) {
-                continue;
-            }
-            bool len_cmp = name_len == std::strlen(arg.long_flag);
-            if (!len_cmp) {
                 continue;
             }
             bool input_cmp = std::strncmp(token, arg.long_flag, name_len) == 0;
@@ -592,7 +607,7 @@ namespace nargparse {
         }
         return false;
     }
-    bool MatchPositional(const ArgumentParser& parser, int& pos_arg_count, int& pos_index) {
+    bool MatchPositional(const ArgumentParser& parser, int& pos_arg_count, int& pos_arg_index) {
         if (!parser.arguments) {
             return false;
         }
@@ -600,7 +615,7 @@ namespace nargparse {
         for (int arg_index = 0; arg_index < parser.arguments_size; ++arg_index) {
             if (IsPositional(parser.arguments[arg_index])) {
                 if (seen_args == pos_arg_count) {
-                    pos_index = arg_index;
+                    pos_arg_index = arg_index;
                     return true;
                 }
                 ++seen_args;
@@ -731,9 +746,6 @@ namespace nargparse {
         return true;
     }
     bool ParseValidateSet(ArgumentParser& parser, Argument& arg, const char* value) {
-        if (!value) {
-            value = "";
-        }
         switch (arg.type) {
             case ArgumentDataType:: kInt: {
                 int v = 239;
@@ -797,6 +809,54 @@ namespace nargparse {
         }
         return true;
     }
+    bool HandleFlag(ArgumentParser& parser, const char* token) {
+        if (IsFlag(parser, token)) {
+            SetFlag(parser, token);
+            return true;
+        }
+        return false;
+    }
+    bool HandleLong(ArgumentParser& parser, int& cli_arg_index, const int argc, const char* const* argv) {
+        const char* token = argv[cli_arg_index];
+        int long_arg_index = -1;
+        const char* inline_value = nullptr;
+        if (MatchLong(parser, token, long_arg_index, inline_value)) {
+            Argument& arg = parser.arguments[long_arg_index];
+            const char* value = ReturnFromInlineValue(inline_value, cli_arg_index, argc, argv);
+            if (!value) {
+                return false;
+            }
+            return ParseValidateSet(parser, arg, value);
+        }
+        return false;
+    }
+    bool HandleShort(ArgumentParser& parser, int& cli_arg_index, const int argc, const char* const* argv) {
+        const char* token = argv[cli_arg_index];
+        int short_arg_index = -1;
+        if (MatchShort(parser, token, short_arg_index)) {
+            Argument& arg = parser.arguments[short_arg_index];
+            const char* value = ReturnFromInlineValue(nullptr, cli_arg_index, argc, argv);
+            if (!value) {
+                return false;
+            }
+            return ParseValidateSet(parser, arg, value);
+        }
+        return false;
+    }
+    bool HandlePositional(ArgumentParser& parser, int& cli_arg_index, const char* token, int& pos_arg_count) {
+        int pos_arg_index = -1;
+        if (MatchPositional(parser, pos_arg_count, pos_arg_index)) {
+            Argument& arg = parser.arguments[pos_arg_index];
+            if (!ParseValidateSet(parser, arg, token)) {
+                return false;
+            }
+            if (arg.nargs == kNargsRequired || arg.nargs == kNargsOptional) {
+                ++pos_arg_count;
+            }
+            return true;
+        }
+        return false;
+    }
     bool Parse(ArgumentParser& parser, int argc, const char* const* argv) {
         int pos_arg_count = 0;
         for (int cli_arg_index = 1; cli_arg_index < argc; ++cli_arg_index) {
@@ -804,53 +864,17 @@ namespace nargparse {
             if (!token) {
                 continue;
             }
-            if (IsFlag(parser, token)) {
-                SetFlag(parser, token);
+            if (HandleFlag(parser, token)) {
                 continue;
             }
-            int long_arg_index = -1;
-            const char* inline_value = nullptr;
-            if (MatchLong(parser, token, long_arg_index, inline_value)) {
-                Argument& arg = parser.arguments[long_arg_index];
-                const char* value = nullptr;
-                if (inline_value) {
-                    value = inline_value;
-                } else {
-                    if (cli_arg_index + 1 >= argc) {
-                        return false;
-                    }
-                    ++cli_arg_index;
-                    value = argv[cli_arg_index];
-                }
-                if (!ParseValidateSet(parser, arg, value)) {
-                    return false;
-                }
+            if (HandleLong(parser, cli_arg_index, argc, argv)) {
                 continue;
             }
-            int short_arg_index = -1;
-            if (MatchShort(parser, token, short_arg_index)) {
-                Argument& arg = parser.arguments[short_arg_index];
-                if (cli_arg_index + 1 >= argc) {
-                    return false;
-                }
-                ++cli_arg_index;
-                const char* value = argv[cli_arg_index];
-                if (!ParseValidateSet(parser, arg, value)) {
-                    return false;
-                }
+            if (HandleShort(parser, cli_arg_index, argc, argv)) {
                 continue;
             }
-            int pos_index = -1;
-            if (!MatchPositional(parser, pos_arg_count, pos_index)) {
+            if (!HandlePositional(parser, cli_arg_index, token, pos_arg_count)) {
                 return false;
-            }
-            Argument& arg = parser.arguments[pos_index];
-
-            if (!ParseValidateSet(parser, arg, token)) {
-                return false;
-            }
-            if (arg.nargs == kNargsRequired || arg.nargs == kNargsOptional) {
-                ++pos_arg_count;
             }
         }
         return FinalCheck(parser);

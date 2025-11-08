@@ -26,11 +26,11 @@ enum class ArgumentDataType {
 
 namespace nargparse {
     
-    const int kNargsZeroOrMore = 0; // 0 - many 
-    const int kNargsOneOrMore = 1; // 1 - many
-    const int kNargsOptional = 2; // 0 or 1
-    const int kNargsRequired = 3; // 1
-    const int kNargsZero = 4; // not used in tests, 0
+    const int kNargsZeroOrMore = 0; 
+    const int kNargsOneOrMore = 1;
+    const int kNargsOptional = 2; 
+    const int kNargsRequired = 3;
+    const int kNargsZero = 4;
     
     struct Argument {
         

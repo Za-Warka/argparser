@@ -17,7 +17,7 @@ const char kHelpArt[] = R"(
           |  $$$$$$/                                                                               
            \______/                                                                                )";
 
-enum class ArgumentDataType {
+enum ArgumentDataType {
     kInt,
     kFloat,
     kStr,
@@ -68,7 +68,6 @@ namespace nargparse {
     
     ArgumentParser CreateParser(const char* name, size_t max_arg_len = 256);
 
-    // Flags
     void AddFlag(ArgumentParser& parser, 
         const char* short_flag, 
         const char* long_flag, 

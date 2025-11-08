@@ -151,6 +151,7 @@ namespace nargparse {
         if (!dest || !src) {
             return;
         }
+        dest = new char[std::strlen(src) + 1];
         std::strcpy(dest, src);
     }
 

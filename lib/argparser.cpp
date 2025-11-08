@@ -47,7 +47,7 @@ void CountSign(const char* src, int& index) {
 }
 
 bool IsInt(const char* src) {
-    if (!src || src == '\0') {
+    if (!src || src[0] == '\0') {
         return false;
     }
     int index = 0;
@@ -61,7 +61,7 @@ bool IsInt(const char* src) {
 }
 
 bool IsFloat(const char* src) {
-    if (!src || src == '\0') {
+    if (!src || src[0] == '\0') {
         return false;
     }
     bool exponent = false;

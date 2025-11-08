@@ -16,32 +16,25 @@ int MaxOfFour(int a, int b, int c, int d) {
 }
 
 bool CheckIntDigit(const char* src, int& index) {
-    if (std::isdigit(src[index])) {
-        ++index;
-        return true;
+    if (!std::isdigit(src[index])) {
+        return false;
     }
-    return false;
+    ++index;
+    return true;
 }
 
 bool CheckFloatDigit(const char* src, int& index, bool& exponent) {
-    if (src[index] == '.' && src[index + 1] != '\0') {
-        if (exponent) {
-            return false;
-        } else {
-            exponent = true;
-            ++index;
-            return true;
-        }
+    if (!std::isdigit(src[index]) && !(src[index] == '.' && src[index + 1] != '\0' && !exponent)) {
+        return false;
+    } else if (src[index] == '.' && src[index + 1] != '\0' && !exponent) {
+        exponent = true;
     }
-    if (std::isdigit(src[index])) {
-        ++index;
-        return true;
-    }
-    return false;
+    ++index;
+    return true;
 }
 
 void CountSign(const char* src, int& index) {
-    if (src[index] == '+' || src[index] == '-') {
+    if (src[0] == '+' || src[0] == '-') {
         ++index;
     }
 }
@@ -80,7 +73,7 @@ bool ParseInt(void* dest, const char* src) {
         return false;
     }
     int temp = std::atoi(src);
-    std::memcpy(static_cast<int*>(dest), &temp, sizeof(int)); 
+    std::memcpy(dest, &temp, sizeof(int));
     return true;  
 }
 
@@ -88,7 +81,7 @@ bool ParseStr(void* dest, const char* src) {
     if (!src) {
         return false;
     }
-    std::memcpy(static_cast<char*>(dest), src, std::strlen(src) * sizeof(char));
+    std::strcpy((char*)dest, src);
     return true;
 }
 
@@ -97,36 +90,34 @@ bool ParseFloat(void* dest, const char* src) {
         return false;
     }
     float temp = std::atof(src);
-    std::memcpy(static_cast<float*>(dest), src, sizeof(float));
+    std::memcpy(dest, &temp, sizeof(float));
     return true;
 }
 
 namespace nargparse {
     void ResizeArgList(Argument*& arguments, int& capacity, int size) {
-        int new_cap = capacity * 2;
-        if (capacity == 0) {
-            new_cap = 4;
-        }
-        Argument* new_args = new Argument[new_cap];
+        int temp_capacity = capacity == 0 ? 4 : capacity * 2;
+        Argument* new_args = new Argument[temp_capacity];
         for (int i = 0; i < size; ++i) {
             new_args[i] = arguments[i];
         }
         delete[] arguments;
         arguments = new_args;
-        capacity = new_cap;
+        capacity = temp_capacity;
     }
 
     void UpdateArgList(Argument*& arguments, int& capacity, int size) {
-        if (capacity <= size) {
+        if (capacity == size) {
             ResizeArgList(arguments, capacity, size);
         }
     }
 
     ArgumentParser CreateParser(const char* name, size_t max_arg_len) {
         ArgumentParser parser;
+        parser.parser_name = new char[strlen(name) + 1];
         std::strcpy(parser.parser_name, name);
         parser.max_arg_len = max_arg_len;
-        UpdateArgList(parser.arguments, parser.arguments_capacity, parser.arguments_size);
+        ResizeArgList(parser.arguments, parser.arguments_capacity, 0);
         return parser;
     }
 
@@ -148,7 +139,8 @@ namespace nargparse {
     }
 
     void CopyChars(char*& dest, const char* src) {
-        if (!dest || !src) {
+        if (!src) {
+            dest = nullptr;
             return;
         }
         dest = new char[std::strlen(src) + 1];
@@ -165,9 +157,9 @@ namespace nargparse {
     }
 
     int TypeSize(ArgumentDataType type) {
-       return (type == kInt) ? sizeof(int) :
-        (type == kFloat) ? sizeof(float) :
-        (type == kStr) ? sizeof(char*) : 0;
+        return (type == kInt) ? sizeof(int) :
+            (type == kFloat) ? sizeof(float) :
+            (type == kStr) ? sizeof(char*) : 0;
     }
 
     void SetArgumentType(Argument& new_arg, ArgumentDataType type) {
@@ -177,7 +169,8 @@ namespace nargparse {
 
     void SetArgToParser(ArgumentParser& parser, Argument& new_arg) {
         UpdateArgList(parser.arguments, parser.arguments_capacity, parser.arguments_size);
-        parser.arguments[++parser.arguments_size] = new_arg;
+        parser.arguments[parser.arguments_size] = new_arg;
+        parser.arguments_size = parser.arguments_size + 1;
     }
 
     void SetArgumentStuff(Argument& new_arg, bool* bound_flag, void* first_value, 

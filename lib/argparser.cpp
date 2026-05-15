@@ -166,48 +166,40 @@ namespace nargparse {
         new_arg.parser_func = parser_func;
     }
 
-    void AddArgumentInternal(ArgumentParser& parser,
-        const char* short_flag, const char* long_flag,
-        void* first_value, bool* bound_flag,
-        const char* name, int nargs, void* validator,
-        const char* help_message, ArgumentDataType type,
-        bool (*parser_func)(void* dest, const char* arg)) {
+    void AddArgumentInternal(ArgumentParser& parser, const char* short_flag, const char* long_flag, 
+        void* first_value, bool* bound_flag, const char* name, int nargs, void* validator, const char* help_message, ArgumentDataType type, bool (*parser_func)(void*, const char*)) {
+            Argument new_arg;
+            SetArgumentChars(new_arg, short_flag, long_flag, name, help_message);
+            SetArgumentStuff(new_arg, bound_flag, first_value, nargs, validator, parser_func);
+            SetArgumentType(new_arg, type);
+            SetArgToParser(parser, new_arg);
+        }
 
-        Argument new_arg;
-        SetArgumentChars(new_arg, short_flag, long_flag, name, help_message);
-        SetArgumentType(new_arg, type);
-        SetArgumentStuff(new_arg, bound_flag, first_value, nargs, validator, parser_func);
-        SetArgToParser(parser, new_arg);
-    }
-
-    void AddFlag(ArgumentParser& parser, 
+     void AddFlag(ArgumentParser& parser, 
         const char* short_flag, 
         const char* long_flag, 
         bool* bound_flag, 
         const char* name, 
         bool default_value) {
-            
+
             *bound_flag = default_value;
-        AddArgumentInternal(parser, 
-            short_flag, 
-            long_flag, 
-            nullptr,
-            bound_flag, 
-            name, 
-            kNargsZero, 
-            nullptr, 
-            nullptr, 
-            kFlag,
-            nullptr);
-    }
-        
-     void AddArgument(ArgumentParser& parser, 
+            AddArgumentInternal(parser, short_flag, long_flag, 
+                nullptr, 
+                bound_flag, name, 
+                kNargsZero, 
+                nullptr, 
+                nullptr, 
+                kFlag, 
+                nullptr);
+        }
+
+    void AddArgument(ArgumentParser& parser, 
         int* dest,
         const char* name, 
         int nargs, 
         bool (*validator)(const int&), 
         const char* help_message) {
-        
+
         AddArgumentInternal(parser, 
             nullptr, nullptr, 
             dest, nullptr, 
@@ -216,7 +208,7 @@ namespace nargparse {
             help_message, 
             kInt, 
             ParseInt);
-    }
+        }
 
     void AddArgument(ArgumentParser& parser, 
         float* dest,

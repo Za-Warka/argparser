@@ -1,0 +1,1461 @@
+Start testing: Jan 26 12:39 MSK
+----------------------------------------------------------
+1/54 Testing: ArgParserTest.EmptyParser
+1/54 Test: ArgParserTest.EmptyParser
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EmptyParser" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.EmptyParser" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.EmptyParser
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.EmptyParser
+[       OK ] ArgParserTest.EmptyParser (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.EmptyParser" end time: Jan 26 12:39 MSK
+"ArgParserTest.EmptyParser" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/54 Testing: ArgParserTest.FlagArguments
+2/54 Test: ArgParserTest.FlagArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FlagArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.FlagArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.FlagArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.FlagArguments
+[       OK ] ArgParserTest.FlagArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.FlagArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.FlagArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/54 Testing: ArgParserTest.PositionalArguments
+3/54 Test: ArgParserTest.PositionalArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.PositionalArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.PositionalArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.PositionalArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.PositionalArguments
+[       OK ] ArgParserTest.PositionalArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.PositionalArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.PositionalArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/54 Testing: ArgParserTest.RepeatedArguments
+4/54 Test: ArgParserTest.RepeatedArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.RepeatedArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.RepeatedArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.RepeatedArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.RepeatedArguments
+[       OK ] ArgParserTest.RepeatedArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.RepeatedArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.RepeatedArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/54 Testing: ArgParserTest.ValidationFunctionSuccess
+5/54 Test: ArgParserTest.ValidationFunctionSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ValidationFunctionSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.ValidationFunctionSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.ValidationFunctionSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.ValidationFunctionSuccess
+[       OK ] ArgParserTest.ValidationFunctionSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.ValidationFunctionSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.ValidationFunctionSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/54 Testing: ArgParserTest.ValidationFunctionFailure
+6/54 Test: ArgParserTest.ValidationFunctionFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ValidationFunctionFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.ValidationFunctionFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.ValidationFunctionFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.ValidationFunctionFailure
+[       OK ] ArgParserTest.ValidationFunctionFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.ValidationFunctionFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.ValidationFunctionFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/54 Testing: ArgParserTest.HelpFlag
+7/54 Test: ArgParserTest.HelpFlag
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.HelpFlag" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.HelpFlag" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.HelpFlag
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.HelpFlag
+[       OK ] ArgParserTest.HelpFlag (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.HelpFlag" end time: Jan 26 12:39 MSK
+"ArgParserTest.HelpFlag" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/54 Testing: ArgParserTest.MixedArguments
+8/54 Test: ArgParserTest.MixedArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.MixedArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.MixedArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.MixedArguments
+[       OK ] ArgParserTest.MixedArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.MixedArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.MixedArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/54 Testing: ArgParserTest.InvalidInteger
+9/54 Test: ArgParserTest.InvalidInteger
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.InvalidInteger" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.InvalidInteger" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.InvalidInteger
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.InvalidInteger
+[       OK ] ArgParserTest.InvalidInteger (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.InvalidInteger" end time: Jan 26 12:39 MSK
+"ArgParserTest.InvalidInteger" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/54 Testing: ArgParserTest.EmptyArguments
+10/54 Test: ArgParserTest.EmptyArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EmptyArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.EmptyArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.EmptyArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.EmptyArguments
+[       OK ] ArgParserTest.EmptyArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.EmptyArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.EmptyArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/54 Testing: ArgParserTest.ShortFlag
+11/54 Test: ArgParserTest.ShortFlag
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ShortFlag" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.ShortFlag" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.ShortFlag
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.ShortFlag
+[       OK ] ArgParserTest.ShortFlag (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.ShortFlag" end time: Jan 26 12:39 MSK
+"ArgParserTest.ShortFlag" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/54 Testing: ArgParserTest.LongFlag
+12/54 Test: ArgParserTest.LongFlag
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.LongFlag" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.LongFlag" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.LongFlag
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.LongFlag
+[       OK ] ArgParserTest.LongFlag (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.LongFlag" end time: Jan 26 12:39 MSK
+"ArgParserTest.LongFlag" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/54 Testing: ArgParserTest.MultipleFlags
+13/54 Test: ArgParserTest.MultipleFlags
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MultipleFlags" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.MultipleFlags" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.MultipleFlags
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.MultipleFlags
+[       OK ] ArgParserTest.MultipleFlags (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.MultipleFlags" end time: Jan 26 12:39 MSK
+"ArgParserTest.MultipleFlags" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/54 Testing: ArgParserTest.CustomValidationSuccess
+14/54 Test: ArgParserTest.CustomValidationSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CustomValidationSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CustomValidationSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CustomValidationSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CustomValidationSuccess
+[       OK ] ArgParserTest.CustomValidationSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CustomValidationSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.CustomValidationSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/54 Testing: ArgParserTest.CustomValidationFailure
+15/54 Test: ArgParserTest.CustomValidationFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CustomValidationFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CustomValidationFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CustomValidationFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CustomValidationFailure
+[       OK ] ArgParserTest.CustomValidationFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CustomValidationFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.CustomValidationFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/54 Testing: ArgParserTest.EdgeCases
+16/54 Test: ArgParserTest.EdgeCases
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EdgeCases" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.EdgeCases" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.EdgeCases
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.EdgeCases
+[       OK ] ArgParserTest.EdgeCases (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.EdgeCases" end time: Jan 26 12:39 MSK
+"ArgParserTest.EdgeCases" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/54 Testing: ArgParserTest.NamedArguments
+17/54 Test: ArgParserTest.NamedArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NamedArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NamedArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NamedArguments
+[       OK ] ArgParserTest.NamedArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NamedArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.NamedArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/54 Testing: ArgParserTest.RequiredNamedArgumentsProvided
+18/54 Test: ArgParserTest.RequiredNamedArgumentsProvided
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.RequiredNamedArgumentsProvided" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.RequiredNamedArgumentsProvided" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.RequiredNamedArgumentsProvided
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.RequiredNamedArgumentsProvided
+[       OK ] ArgParserTest.RequiredNamedArgumentsProvided (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.RequiredNamedArgumentsProvided" end time: Jan 26 12:39 MSK
+"ArgParserTest.RequiredNamedArgumentsProvided" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/54 Testing: ArgParserTest.RequiredNamedArgumentsMissing
+19/54 Test: ArgParserTest.RequiredNamedArgumentsMissing
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.RequiredNamedArgumentsMissing" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.RequiredNamedArgumentsMissing" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.RequiredNamedArgumentsMissing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.RequiredNamedArgumentsMissing
+[       OK ] ArgParserTest.RequiredNamedArgumentsMissing (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.RequiredNamedArgumentsMissing" end time: Jan 26 12:39 MSK
+"ArgParserTest.RequiredNamedArgumentsMissing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/54 Testing: ArgParserTest.MixedAllTypes
+20/54 Test: ArgParserTest.MixedAllTypes
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedAllTypes" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.MixedAllTypes" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.MixedAllTypes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.MixedAllTypes
+[       OK ] ArgParserTest.MixedAllTypes (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.MixedAllTypes" end time: Jan 26 12:39 MSK
+"ArgParserTest.MixedAllTypes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/54 Testing: ArgParserTest.NamedArgumentValidationSuccess
+21/54 Test: ArgParserTest.NamedArgumentValidationSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedArgumentValidationSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NamedArgumentValidationSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NamedArgumentValidationSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NamedArgumentValidationSuccess
+[       OK ] ArgParserTest.NamedArgumentValidationSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NamedArgumentValidationSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.NamedArgumentValidationSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/54 Testing: ArgParserTest.NamedArgumentValidationFailure
+22/54 Test: ArgParserTest.NamedArgumentValidationFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedArgumentValidationFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NamedArgumentValidationFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NamedArgumentValidationFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NamedArgumentValidationFailure
+[       OK ] ArgParserTest.NamedArgumentValidationFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NamedArgumentValidationFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.NamedArgumentValidationFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/54 Testing: ArgParserTest.MixedFlagsNamedAndPositional
+23/54 Test: ArgParserTest.MixedFlagsNamedAndPositional
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedFlagsNamedAndPositional" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.MixedFlagsNamedAndPositional" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.MixedFlagsNamedAndPositional
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.MixedFlagsNamedAndPositional
+[       OK ] ArgParserTest.MixedFlagsNamedAndPositional (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.MixedFlagsNamedAndPositional" end time: Jan 26 12:39 MSK
+"ArgParserTest.MixedFlagsNamedAndPositional" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/54 Testing: ArgParserTest.MultipleNamedArgumentCalls
+24/54 Test: ArgParserTest.MultipleNamedArgumentCalls
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MultipleNamedArgumentCalls" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.MultipleNamedArgumentCalls" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.MultipleNamedArgumentCalls
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.MultipleNamedArgumentCalls
+[       OK ] ArgParserTest.MultipleNamedArgumentCalls (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.MultipleNamedArgumentCalls" end time: Jan 26 12:39 MSK
+"ArgParserTest.MultipleNamedArgumentCalls" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/54 Testing: ArgParserTest.EqualsSignSyntax
+25/54 Test: ArgParserTest.EqualsSignSyntax
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.EqualsSignSyntax" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.EqualsSignSyntax" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.EqualsSignSyntax
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.EqualsSignSyntax
+[       OK ] ArgParserTest.EqualsSignSyntax (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.EqualsSignSyntax" end time: Jan 26 12:39 MSK
+"ArgParserTest.EqualsSignSyntax" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/54 Testing: ArgParserTest.DuplicateSingleArgument
+26/54 Test: ArgParserTest.DuplicateSingleArgument
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.DuplicateSingleArgument" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.DuplicateSingleArgument" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.DuplicateSingleArgument
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.DuplicateSingleArgument
+[       OK ] ArgParserTest.DuplicateSingleArgument (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.DuplicateSingleArgument" end time: Jan 26 12:39 MSK
+"ArgParserTest.DuplicateSingleArgument" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/54 Testing: ArgParserTest.FloatValidationSuccess
+27/54 Test: ArgParserTest.FloatValidationSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatValidationSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.FloatValidationSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.FloatValidationSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.FloatValidationSuccess
+[       OK ] ArgParserTest.FloatValidationSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.FloatValidationSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.FloatValidationSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/54 Testing: ArgParserTest.FloatValidationFailure
+28/54 Test: ArgParserTest.FloatValidationFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatValidationFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.FloatValidationFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.FloatValidationFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.FloatValidationFailure
+[       OK ] ArgParserTest.FloatValidationFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.FloatValidationFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.FloatValidationFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/54 Testing: ArgParserTest.FloatVectorValidationSuccess
+29/54 Test: ArgParserTest.FloatVectorValidationSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatVectorValidationSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.FloatVectorValidationSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.FloatVectorValidationSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.FloatVectorValidationSuccess
+[       OK ] ArgParserTest.FloatVectorValidationSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.FloatVectorValidationSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.FloatVectorValidationSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/54 Testing: ArgParserTest.FloatVectorValidationFailure
+30/54 Test: ArgParserTest.FloatVectorValidationFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FloatVectorValidationFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.FloatVectorValidationFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.FloatVectorValidationFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.FloatVectorValidationFailure
+[       OK ] ArgParserTest.FloatVectorValidationFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.FloatVectorValidationFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.FloatVectorValidationFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/54 Testing: ArgParserTest.StringValidationSuccess
+31/54 Test: ArgParserTest.StringValidationSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringValidationSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StringValidationSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StringValidationSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StringValidationSuccess
+[       OK ] ArgParserTest.StringValidationSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StringValidationSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.StringValidationSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/54 Testing: ArgParserTest.StringValidationFailure
+32/54 Test: ArgParserTest.StringValidationFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringValidationFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StringValidationFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StringValidationFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StringValidationFailure
+[       OK ] ArgParserTest.StringValidationFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StringValidationFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.StringValidationFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/54 Testing: ArgParserTest.StringGracefulOverflow
+33/54 Test: ArgParserTest.StringGracefulOverflow
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringGracefulOverflow" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StringGracefulOverflow" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StringGracefulOverflow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StringGracefulOverflow
+[       OK ] ArgParserTest.StringGracefulOverflow (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StringGracefulOverflow" end time: Jan 26 12:39 MSK
+"ArgParserTest.StringGracefulOverflow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/54 Testing: ArgParserTest.StringVectorValidationSuccess
+34/54 Test: ArgParserTest.StringVectorValidationSuccess
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringVectorValidationSuccess" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StringVectorValidationSuccess" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StringVectorValidationSuccess
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StringVectorValidationSuccess
+[       OK ] ArgParserTest.StringVectorValidationSuccess (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StringVectorValidationSuccess" end time: Jan 26 12:39 MSK
+"ArgParserTest.StringVectorValidationSuccess" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/54 Testing: ArgParserTest.StringVectorValidationFailure
+35/54 Test: ArgParserTest.StringVectorValidationFailure
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringVectorValidationFailure" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StringVectorValidationFailure" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StringVectorValidationFailure
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StringVectorValidationFailure
+[       OK ] ArgParserTest.StringVectorValidationFailure (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StringVectorValidationFailure" end time: Jan 26 12:39 MSK
+"ArgParserTest.StringVectorValidationFailure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/54 Testing: ArgParserTest.StringVectorLifetimes
+36/54 Test: ArgParserTest.StringVectorLifetimes
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StringVectorLifetimes" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StringVectorLifetimes" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StringVectorLifetimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StringVectorLifetimes
+[       OK ] ArgParserTest.StringVectorLifetimes (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StringVectorLifetimes" end time: Jan 26 12:39 MSK
+"ArgParserTest.StringVectorLifetimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/54 Testing: ArgParserTest.MixedTypesWithValidation
+37/54 Test: ArgParserTest.MixedTypesWithValidation
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.MixedTypesWithValidation" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.MixedTypesWithValidation" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.MixedTypesWithValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.MixedTypesWithValidation
+[       OK ] ArgParserTest.MixedTypesWithValidation (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.MixedTypesWithValidation" end time: Jan 26 12:39 MSK
+"ArgParserTest.MixedTypesWithValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/54 Testing: ArgParserTest.PositionalFloatArguments
+38/54 Test: ArgParserTest.PositionalFloatArguments
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.PositionalFloatArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.PositionalFloatArguments" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.PositionalFloatArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.PositionalFloatArguments
+[       OK ] ArgParserTest.PositionalFloatArguments (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.PositionalFloatArguments" end time: Jan 26 12:39 MSK
+"ArgParserTest.PositionalFloatArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/54 Testing: ArgParserTest.StructureBasedOptions
+39/54 Test: ArgParserTest.StructureBasedOptions
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.StructureBasedOptions" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.StructureBasedOptions" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.StructureBasedOptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.StructureBasedOptions
+[       OK ] ArgParserTest.StructureBasedOptions (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.StructureBasedOptions" end time: Jan 26 12:39 MSK
+"ArgParserTest.StructureBasedOptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/54 Testing: ArgParserTest.NestedStructureOptions
+40/54 Test: ArgParserTest.NestedStructureOptions
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NestedStructureOptions" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NestedStructureOptions" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NestedStructureOptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NestedStructureOptions
+[       OK ] ArgParserTest.NestedStructureOptions (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NestedStructureOptions" end time: Jan 26 12:39 MSK
+"ArgParserTest.NestedStructureOptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/54 Testing: ArgParserTest.ComplexStructureWithMixedTypes
+41/54 Test: ArgParserTest.ComplexStructureWithMixedTypes
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.ComplexStructureWithMixedTypes" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.ComplexStructureWithMixedTypes" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.ComplexStructureWithMixedTypes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.ComplexStructureWithMixedTypes
+[       OK ] ArgParserTest.ComplexStructureWithMixedTypes (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.ComplexStructureWithMixedTypes" end time: Jan 26 12:39 MSK
+"ArgParserTest.ComplexStructureWithMixedTypes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/54 Testing: ArgParserTest.NargsOneOrMoreWithNoValues
+42/54 Test: ArgParserTest.NargsOneOrMoreWithNoValues
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NargsOneOrMoreWithNoValues" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NargsOneOrMoreWithNoValues" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NargsOneOrMoreWithNoValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NargsOneOrMoreWithNoValues
+[       OK ] ArgParserTest.NargsOneOrMoreWithNoValues (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NargsOneOrMoreWithNoValues" end time: Jan 26 12:39 MSK
+"ArgParserTest.NargsOneOrMoreWithNoValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/54 Testing: ArgParserTest.NargsOneOrMoreWithSingleValue
+43/54 Test: ArgParserTest.NargsOneOrMoreWithSingleValue
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NargsOneOrMoreWithSingleValue" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NargsOneOrMoreWithSingleValue" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NargsOneOrMoreWithSingleValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NargsOneOrMoreWithSingleValue
+[       OK ] ArgParserTest.NargsOneOrMoreWithSingleValue (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NargsOneOrMoreWithSingleValue" end time: Jan 26 12:39 MSK
+"ArgParserTest.NargsOneOrMoreWithSingleValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/54 Testing: ArgParserTest.NargsOneOrMoreWithMultipleValues
+44/54 Test: ArgParserTest.NargsOneOrMoreWithMultipleValues
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NargsOneOrMoreWithMultipleValues" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NargsOneOrMoreWithMultipleValues" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NargsOneOrMoreWithMultipleValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NargsOneOrMoreWithMultipleValues
+[       OK ] ArgParserTest.NargsOneOrMoreWithMultipleValues (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NargsOneOrMoreWithMultipleValues" end time: Jan 26 12:39 MSK
+"ArgParserTest.NargsOneOrMoreWithMultipleValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/54 Testing: ArgParserTest.NamedNargsOneOrMoreWithNoValues
+45/54 Test: ArgParserTest.NamedNargsOneOrMoreWithNoValues
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedNargsOneOrMoreWithNoValues" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NamedNargsOneOrMoreWithNoValues" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NamedNargsOneOrMoreWithNoValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NamedNargsOneOrMoreWithNoValues
+[       OK ] ArgParserTest.NamedNargsOneOrMoreWithNoValues (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NamedNargsOneOrMoreWithNoValues" end time: Jan 26 12:39 MSK
+"ArgParserTest.NamedNargsOneOrMoreWithNoValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/54 Testing: ArgParserTest.NamedNargsOneOrMoreWithValues
+46/54 Test: ArgParserTest.NamedNargsOneOrMoreWithValues
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.NamedNargsOneOrMoreWithValues" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.NamedNargsOneOrMoreWithValues" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.NamedNargsOneOrMoreWithValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.NamedNargsOneOrMoreWithValues
+[       OK ] ArgParserTest.NamedNargsOneOrMoreWithValues (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.NamedNargsOneOrMoreWithValues" end time: Jan 26 12:39 MSK
+"ArgParserTest.NamedNargsOneOrMoreWithValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/54 Testing: ArgParserTest.FunnyArgumentValue
+47/54 Test: ArgParserTest.FunnyArgumentValue
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.FunnyArgumentValue" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.FunnyArgumentValue" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.FunnyArgumentValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.FunnyArgumentValue
+[       OK ] ArgParserTest.FunnyArgumentValue (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.FunnyArgumentValue" end time: Jan 26 12:39 MSK
+"ArgParserTest.FunnyArgumentValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/54 Testing: ArgParserTest.CStyleIterationNamedInt
+48/54 Test: ArgParserTest.CStyleIterationNamedInt
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationNamedInt" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationNamedInt" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationNamedInt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationNamedInt
+[       OK ] ArgParserTest.CStyleIterationNamedInt (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationNamedInt" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationNamedInt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/54 Testing: ArgParserTest.CStyleIterationNamedFloat
+49/54 Test: ArgParserTest.CStyleIterationNamedFloat
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationNamedFloat" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationNamedFloat" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationNamedFloat
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationNamedFloat
+[       OK ] ArgParserTest.CStyleIterationNamedFloat (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationNamedFloat" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationNamedFloat" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/54 Testing: ArgParserTest.CStyleIterationNamedString
+50/54 Test: ArgParserTest.CStyleIterationNamedString
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationNamedString" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationNamedString" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationNamedString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationNamedString
+[       OK ] ArgParserTest.CStyleIterationNamedString (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationNamedString" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationNamedString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/54 Testing: ArgParserTest.CStyleIterationPositionalInt
+51/54 Test: ArgParserTest.CStyleIterationPositionalInt
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationPositionalInt" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationPositionalInt" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationPositionalInt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationPositionalInt
+[       OK ] ArgParserTest.CStyleIterationPositionalInt (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationPositionalInt" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationPositionalInt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/54 Testing: ArgParserTest.CStyleIterationPositionalString
+52/54 Test: ArgParserTest.CStyleIterationPositionalString
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationPositionalString" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationPositionalString" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationPositionalString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationPositionalString
+[       OK ] ArgParserTest.CStyleIterationPositionalString (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationPositionalString" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationPositionalString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/54 Testing: ArgParserTest.CStyleIterationEmpty
+53/54 Test: ArgParserTest.CStyleIterationEmpty
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationEmpty" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationEmpty
+[       OK ] ArgParserTest.CStyleIterationEmpty (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationEmpty" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/54 Testing: ArgParserTest.CStyleIterationMixed
+54/54 Test: ArgParserTest.CStyleIterationMixed
+Command: "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests" "--gtest_filter=ArgParserTest.CStyleIterationMixed" "--gtest_also_run_disabled_tests"
+Directory: /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests
+"ArgParserTest.CStyleIterationMixed" start time: Jan 26 12:39 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ArgParserTest.CStyleIterationMixed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArgParserTest
+[ RUN      ] ArgParserTest.CStyleIterationMixed
+[       OK ] ArgParserTest.CStyleIterationMixed (0 ms)
+[----------] 1 test from ArgParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ArgParserTest.CStyleIterationMixed" end time: Jan 26 12:39 MSK
+"ArgParserTest.CStyleIterationMixed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 26 12:39 MSK

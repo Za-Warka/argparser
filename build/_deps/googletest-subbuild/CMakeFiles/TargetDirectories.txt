@@ -1,0 +1,3 @@
+/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,5 @@
+if(EXISTS "/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests[1]_tests.cmake")
+  include("/home/zawarka/itmo/cpp_itmo/labwork3-Za-Warka/build/tests/argparser_tests[1]_tests.cmake")
+else()
+  add_test(argparser_tests_NOT_BUILT argparser_tests_NOT_BUILT)
+endif()
